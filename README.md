@@ -10,7 +10,7 @@ A computer vision portfolio project developed by **Amir Mohammad Karimi** as par
 
 ## Project demo
 
-[View demonstration videos and sample outputs](../../releases) — demo media will be added to the Releases section.
+[View the published project demo and screenshot](https://github.com/amirmhkr85-ops/computer-vision-studio/releases/tag/demo-v1). A video demonstration is planned for a later update.
 
 ## Features
 
